@@ -9,8 +9,6 @@
   - [LAMPって何？](#lamp%E3%81%A3%E3%81%A6%E4%BD%95%EF%BC%9F)
 - [ApacheでWebサーバーを構築してみよう](#apache%E3%81%A7web%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%92%E6%A7%8B%E7%AF%89%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
   - [Apacheをインストールしよう](#apache%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%82%88%E3%81%86)
-    - [パッケージ管理ツール](#%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%83%84%E3%83%BC%E3%83%AB)
-    - [YumでApacheをインストールしよう](#yum%E3%81%A7apache%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%82%88%E3%81%86)
   - [httpdの起動と動作確認](#httpd%E3%81%AE%E8%B5%B7%E5%8B%95%E3%81%A8%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
   - [DirectoryIndexって何？](#directoryindex%E3%81%A3%E3%81%A6%E4%BD%95%EF%BC%9F)
   - [DocumentRootって何？](#documentroot%E3%81%A3%E3%81%A6%E4%BD%95%EF%BC%9F)
@@ -108,16 +106,16 @@ LAMPスタックの上に実装されたWebアプリケーションとして、�
 
 # ApacheでWebサーバーを構築してみよう
 
-LAMPのAです。
+「`Apache HTTP Server`」が正式名称ですが、サーバーを弄るときには「`httpd`」と記述されていることが多いです。
+また、口語的に「`アパッチ`」、「`Apache`」とは、大抵「`Apache HTTP Server`」を指します。
 
-「Apache HTTP Server」が正式名称ですが、サーバーを弄るときには「`httpd`」と記述されていることが多いです。
-また、口語的に「アパッチ」、「Apache」とは、大抵「Apache HTTP Server」を指します。
+LAMPのAです。
 
 ## Apacheをインストールしよう
 
 ### パッケージ管理ツール
 
-Linuxの世界では、Apacheに限らない各種ミドルウェアは、パッケージという簡単にインストールできる形態で頒布されています（基本無料）。
+Linuxの世界では、Apacheに限らない各種ミドルウェアは、パッケージという簡単にインストールできる形態で頒布されています。
 
 このカリキュラムで使用しているAmazon Linuxでは、パッケージのインストールに[yum](https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/ch-yum.html)というパッケージ管理ツールを使用します。
 
@@ -262,6 +260,6 @@ vim -R /etc/httpd/conf/httpd.conf
     - `/var/www/index.htm`のような適当なファイルを作成してみよう
 
 最終的に、`http://{サーバーのPublicIP}/`というURLにアクセスした時に、
-`/var/www/index.htm`のファイルの内容が表示されたら成功ですね。
+`/var/www/index.htm`のファイルの内容が表示されたら成功です。
 
-最後に、`DocumentRoot`の設定を`/var/www/html`に戻しておいてください。
+確認が終わったら、最後に、`DocumentRoot`の設定を`/var/www/html`に戻しておいてください。
