@@ -28,7 +28,7 @@ BashとはLinux系OSでは初期選択されているシェル（ユーザーイ
 
 Windowsでいうところのエクスプローラーみたいなもんだと考えてください。
 
-![GUIシェル(Windowsなど)](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/windows_shell.png)
+![GUIシェル(Windowsなど)](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/gui_shell.png)
 
 
 実は、いままで幾つかコマンドを実行してきましたが、それらのコマンドを渡していた相手がBashなのでした。
