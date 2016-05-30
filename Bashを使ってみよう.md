@@ -14,7 +14,7 @@
 - [課題](#%E8%AA%B2%E9%A1%8C)
   - [課題1](#%E8%AA%B2%E9%A1%8C1)
   - [課題2](#%E8%AA%B2%E9%A1%8C2)
-  - [応用課題（課題が簡単すぎた場合）](#%E5%BF%9C%E7%94%A8%E8%AA%B2%E9%A1%8C%EF%BC%88%E8%AA%B2%E9%A1%8C%E3%81%8C%E7%B0%A1%E5%8D%98%E3%81%99%E3%81%8E%E3%81%9F%E5%A0%B4%E5%90%88%EF%BC%89)
+  - [応用課題（できればやる）](#%E5%BF%9C%E7%94%A8%E8%AA%B2%E9%A1%8C%EF%BC%88%E3%81%A7%E3%81%8D%E3%82%8C%E3%81%B0%E3%82%84%E3%82%8B%EF%BC%89)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -220,7 +220,7 @@ bash random_numbers.sh > random_test.txt
 
 課題1の出力結果ファイルの内容を、昇順・重複なしで出力するコマンドを記述してください。
 
-## 応用課題（課題が簡単すぎた場合）
+## 応用課題（できればやる）
 
 とあるWebサイトのアクセスログから、アクセスの多いIPアドレスと回数を降順に並べてください。
 
