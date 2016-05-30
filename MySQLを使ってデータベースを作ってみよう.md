@@ -1,3 +1,4 @@
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
@@ -8,15 +9,10 @@
   - [データベースの構造](#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E6%A7%8B%E9%80%A0)
   - [RDBMSの利点](#rdbms%E3%81%AE%E5%88%A9%E7%82%B9)
   - [SQLって何？](#sql%E3%81%A3%E3%81%A6%E4%BD%95%EF%BC%9F)
-    - [データ定義言語(DDL)](#%E3%83%87%E3%83%BC%E3%82%BF%E5%AE%9A%E7%BE%A9%E8%A8%80%E8%AA%9Eddl)
-    - [データ操作言語(DML)](#%E3%83%87%E3%83%BC%E3%82%BF%E6%93%8D%E4%BD%9C%E8%A8%80%E8%AA%9Edml)
-    - [データ制御言語(DCL)](#%E3%83%87%E3%83%BC%E3%82%BF%E5%88%B6%E5%BE%A1%E8%A8%80%E8%AA%9Edcl)
 - [データベース（MySQL）に触れてみよう](#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%EF%BC%88mysql%EF%BC%89%E3%81%AB%E8%A7%A6%E3%82%8C%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
   - [MySQLのインストール](#mysql%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
   - [MySQLにログインしてみよう](#mysql%E3%81%AB%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
   - [データベース・テーブルを作ってみよう](#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%83%BB%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
-    - [データベース作成](#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E4%BD%9C%E6%88%90)
-    - [テーブル作成](#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E4%BD%9C%E6%88%90)
   - [テーブルにレコードを追加してみよう](#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AB%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
   - [追加したレコードを検索してみよう](#%E8%BF%BD%E5%8A%A0%E3%81%97%E3%81%9F%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%A4%9C%E7%B4%A2%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
 - [課題](#%E8%AA%B2%E9%A1%8C)
@@ -61,7 +57,9 @@ MySQLという名前からもわかるように、
 
 一般的なRDBMSにおけるデータベースは、基本的に下記のようなデータ構造となっています。
 
-!DB概念図!
+<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/DB_image.png">
+![データベースの構造イメージ](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/DB_image.png)
+</a>
 
 * データベース(図中の`ECサイトのデータベース`など)という大きな箱がある
 * データベースの中に、テーブル(図中の`ユーザ`など)が存在する
@@ -137,8 +135,8 @@ MySQLに対して命令(あのデータ検索しろ、このデータを追加�
 yum install mysql mysql-server
 ```
 
-例によって、自動起動の設定とmysqlの起動を行います。
-`mysql-server`は`mysqld`と表記される場合が多いです。
+例によって、自動起動の設定と`mysql-server`の起動を行います。
+`mysql-server`は、サーバー上では`mysqld`と表記されている場合が多いです。
 
 ```
 chkconfig mysqld on
@@ -327,11 +325,8 @@ SELECT password FROM user_info WHERE name = "user1";
 
 # 課題
 
-下記のSQL文を調べて実行してください。
+下記のSQL文を調べて考えてみてください。
 
-1. `user_info`テーブルに追加した全ユーザパスワードを変更してみよう
-    * user1 => password1
-    * user2 => password2
-    * user3 => password3
-    * user4 => password4
+1. `user_info`テーブルに追加したuser4のパスワードを変更してみよう
+    * user4 -> password4
 2. user4のレコードを削除してみよう
