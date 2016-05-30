@@ -39,8 +39,9 @@ Webページのデータをサービスする役割を持つコンピュータ�
 
 そのため、どんなメーカーのスマートフォンでも同じようにWebページを閲覧することができるのです。
 
+<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_app_server_arch.png">
 ![Webサーバーのイメージ図](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_app_server_arch.png)
-
+</a>
 
 ## Webアプリケーションって何？
 
@@ -60,8 +61,9 @@ Webサーバーとは、”Webブラウザから要求されたデータを探�
 これら21世紀の素敵なインターネットは、（例によって大雑把な説明ですが）下図のようなアーキテクチャで実装された
 Webアプリケーションによって実現しています。
 
+<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_app_server_arch.png">
 ![Webアプリケーションのイメージ図](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_app_server_arch.png)
-
+</a>
 
 前項のWebサーバーに加えて、下記の要素が増えました。
 
@@ -99,7 +101,9 @@ LAMPとは、下記のミドルウェアの頭文字をもじった単語です�
 
 実は、このカリキュラムで今まで学んできた内容は"LAMP"の"L"(の基礎の基礎)だったのです。
 
+<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/lamp_stack.png">
 ![LAMPスタック](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/lamp_stack.png)
+</a>
 
 LAMPスタックの上に実装されたWebアプリケーションとして、主に下記のようなものがあります。
 
