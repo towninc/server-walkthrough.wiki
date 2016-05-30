@@ -260,8 +260,8 @@ vim /var/www/html/index.php
         <!-- ↓ここから追加↓ -->
         <?php if ($logged_in): ?>
             <?php echo "こんにちは".$_POST["username"]."さん"?>
-        <?php else:?>
-            <?php echo $_POST["username"]."さんは知りません。"?>
+        <?php elseif (!empty($_POST["username"])):?>
+            <?php echo $_POST["username"]."さんが見つかりませんでした。入力情報を確認してください"?>
         <?php endif;?>
         <!-- ↑ここまで追加↑ -->
     </body>
