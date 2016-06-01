@@ -425,6 +425,8 @@ if (!empty($data)) {
 </html>
 ```
 
+確認が終わったら、追加したデバッグコードは消しておいてください。
+
 # より詳しい情報
 
 [フォームデータを送信する - MDN](https://developer.mozilla.org/ja/docs/Web/Guide/HTML/Forms/Sending_and_retrieving_form_data)
