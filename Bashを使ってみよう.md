@@ -224,7 +224,7 @@ bash random_numbers.sh > random_test.txt
 
 とあるWebサイトのアクセスログから、アクセスの多いIPアドレスと回数を降順に並べてください。
 
-アクセスログ(`accesslog-sample.tar.gz`)はRedmineのチケットに添付してあります。
+アクセスログ(`accesslog-sample.tar.gz`)はバックログのチケットに添付してあります。
 (添付されていなければ、遠慮なく社員の方やアルバイトの方に聞いて下さい。)
 
 Linuxのコマンドで使えそうなものを組み合わせてコマンドを作成してみてください。
