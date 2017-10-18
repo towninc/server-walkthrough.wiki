@@ -14,7 +14,7 @@ SSLプロトコルを使用しており、通信内容が暗号化されます�
 まずはSSL証明書が必要なので取得します。  
 今回は無料でSSL証明書が作成可能なLet's Encrypt ( https://letsencrypt.jp/ ) を使用します。
 
-Let's EncryptでのSSL証明書の作成方法は以下が参考になります。  
+Let's EncryptでのSSL証明書の作成方法は以下を参考にしてください。
 https://letsencrypt.jp/usage/  
 
 Certbotというソフトをインストールして適宜設定をしていく形になります。
