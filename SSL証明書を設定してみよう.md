@@ -1,11 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-
-- [ドメインを取得してみよう](#%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%92%E5%8F%96%E5%BE%97%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
-- [ComodoFreeSSLを入れてみよう](#comodofreessl%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Let's Encryptを使ってSSL証明書をWebサーバーに設定しよう
 
