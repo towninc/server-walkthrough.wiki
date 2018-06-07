@@ -257,6 +257,7 @@ vim -R /etc/httpd/conf/httpd.conf
 `DocumentRoot`とは、どのディレクトリ以下をインターネット上に公開するか？という設定です。
 特に`/var/www/html`である必要性は無いのですが、慣習的に`/var/www/html`であることが多いです。
 
+これらは任意に変更でき、変更した場合にはapacheを再起動するなどconfigを読み直す必要があります。
 
 # 課題
 
