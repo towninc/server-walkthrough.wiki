@@ -39,8 +39,8 @@ Webページのデータをサービスする役割を持つコンピュータ�
 
 そのため、どんなメーカーのスマートフォンでも同じようにWebページを閲覧することができるのです。
 
-<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_app_server_arch.png">
-![Webサーバーのイメージ図](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_server_arch.png)
+<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_server_arch.png">
+Webサーバーのイメージ図
 </a>
 
 ## Webアプリケーションって何？
@@ -62,7 +62,7 @@ Webサーバーとは、”Webブラウザから要求されたデータを探�
 Webアプリケーションによって実現しています。
 
 <a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_app_server_arch.png">
-![Webアプリケーションのイメージ図](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_app_server_arch.png)
+Webアプリケーションのイメージ図
 </a>
 
 前項のWebサーバーに加えて、下記の要素が増えました。
