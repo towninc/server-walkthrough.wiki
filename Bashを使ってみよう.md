@@ -66,7 +66,6 @@ service tomcat7 start
 詳しいBashの仕様や使い方は以下など参考になるかと思います。
 
 - [bash 入門](https://rat.cis.k.hosei.ac.jp/article/linux/bash_intro.html)
-- [bash | 変数型と文字列、配列の取り扱いやif,for,whileなどの制御文の基本文法](http://bi.biopapyrus.net/linux/bash.html)
 
 ターミナルに打ちこんで試してみましょう。
 
