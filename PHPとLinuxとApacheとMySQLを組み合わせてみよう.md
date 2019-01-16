@@ -67,9 +67,7 @@ vim /var/www/html/index.php
 それでは、`http://{サーバーのPublicIP}/`にアクセスしてみましょう。
 下図のような画面が表示されたら成功です。お疲れ様です。
 
-<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/phpinfo.png">
 ![phpinfo](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/phpinfo.png)
-</a>
 
 ちなみに、この[phpinfo](http://php.net/manual/ja/function.phpinfo.php)とは、
 PHPの内部的な設定状況を出力する関数で、PHPが正しく動いているか確認する手段としてよく利用されます。
@@ -79,9 +77,7 @@ PHPの内部的な設定状況を出力する関数で、PHPが正しく動い�
 
 現在の状況を概念図に落とすと下図のように表すことができます。
 
-<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/apache_php_arch.png">
 ![PHPとApacheの連携](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/apache_php_arch.png)
-</a>
 
 つまり、Apacheは、Webブラウザから`index.php`をリクエストされた際に、
 `index.php`をそのままWebブラウザへ返すのではなく、`index.php`をPHP処理系で実行した結果を返しているのです。
