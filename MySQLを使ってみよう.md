@@ -57,9 +57,9 @@ MySQLという名前からもわかるように、
 
 一般的なRDBMSにおけるデータベースは、基本的に下記のようなデータ構造となっています。
 
-<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/DB_image.png">
+
 ![データベースの構造イメージ](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/DB_image.png)
-</a>
+
 
 * データベース(図中の`ECサイトのデータベース`など)という大きな箱がある
 * データベースの中に、テーブル(図中の`ユーザ`など)が存在する
