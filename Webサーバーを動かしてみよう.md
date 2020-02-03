@@ -153,7 +153,7 @@ yum search apache http server
 # いろいろヒットしますが、
 # httpd24.x86_64 : Apache HTTP Server
 # をインストールしましょう
-yum install httpd24
+yum install httpd
 ```
 
 ## httpdの起動と動作確認
@@ -161,13 +161,13 @@ yum install httpd24
 まずApacheを起動します
 
 ```
-service httpd start
+systmectl start httpd
 ```
 
 ブラウザを開いて `http://{サーバーのPublicIP}/` にアクセスしてみましょう。
 
 ```
-Amazon Linux AMI Test Page
+Amazon Linux2 AMI Test Page
 ```
 
 というページが出ていれば大丈夫です。おめでとう。
@@ -176,7 +176,7 @@ Amazon Linux AMI Test Page
 またstartしなくてはならないので、サーバー起動時にApacheも自動起動するように設定しておきましょう。
 
 ```
-chkconfig httpd on
+systemctl enable httpd
 ```
 
 テストページを見せられても誰も得しないので、
