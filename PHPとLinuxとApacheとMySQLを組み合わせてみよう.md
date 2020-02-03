@@ -36,11 +36,11 @@ LAMPのPです。
 
 ## PHPのインストールと動作確認
 
-`php54`パッケージをインストールして下さい。
-ついでに、後ほど使うので`php54-pdo`や`php54-mysql`も入れておいてください。
+`php`パッケージをインストールして下さい。
+ついでに、後ほど使うので`php-pdo`や`php-mysql`も入れておいてください。
 
 ```
-yum install php54 php54-pdo php54-mysql
+yum install php php-pdo php-mysql
 ```
 
 Apacheの`DirectoryIndex`の設定の先頭に`index.php`を追加しておいてください。
@@ -99,13 +99,13 @@ PHPの内部的な設定状況を出力する関数で、PHPが正しく動い�
 エラーログ(なにかマズいことが起きた際にエラーが出力される)を確認して見ましょう。
 
 ```
-tailf /var/log/httpd/error_log
+tail -f /var/log/httpd/error_log
 ```
 
 ちなみに、アクセスログ(正常時もアクセスの履歴が残るファイル)は下記になります。
 
 ```
-tailf /var/log/httpd/access_log
+tail -f /var/log/httpd/access_log
 ```
 
 ## PHPの使い方について
@@ -215,7 +215,7 @@ vim /var/www/html/index.php
         $username = $_POST["username"];
         $password = $_POST["password"];
         try {
-            $dbh = new PDO('mysql:dbname=form;host=localhost', 'root', '');
+            $dbh = new PDO('mysql:dbname=form;host=localhost', 'root', 'Intern@1234');
         } catch (PDOException $e) {
             exit('データベースに接続できませんでした'.$e->getMessage());
         }
