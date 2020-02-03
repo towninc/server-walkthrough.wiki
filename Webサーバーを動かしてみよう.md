@@ -156,7 +156,7 @@ yum install httpd
 まずApacheを起動します
 
 ```
-systmectl start httpd
+systemctl start httpd
 ```
 
 ブラウザを開いて `http://{サーバーのPublicIP}/` にアクセスしてみましょう。
