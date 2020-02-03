@@ -98,9 +98,7 @@ LAMPとは、下記のミドルウェアの頭文字をもじった単語です�
 
 実は、このカリキュラムで今まで学んできた内容は"LAMP"の"L"(の基礎の基礎)だったのです。
 
-<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/lamp_stack.png">
 ![LAMPスタック](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/lamp_stack.png)
-</a>
 
 LAMPスタックの上に実装されたWebアプリケーションとして、主に下記のようなものがあります。
 
