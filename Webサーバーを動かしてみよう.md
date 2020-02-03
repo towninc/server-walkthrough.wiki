@@ -145,13 +145,13 @@ yum search (キーワード)
 
 ### YumでApacheをインストールしよう
 
-`httpd24`パッケージをインストールして下さい。
+`httpd`パッケージをインストールして下さい。
 
 ```
 # パッケージ検索
 yum search apache http server
 # いろいろヒットしますが、
-# httpd24.x86_64 : Apache HTTP Server
+# httpd.x86_64 : Apache HTTP Server
 # をインストールしましょう
 yum install httpd
 ```
