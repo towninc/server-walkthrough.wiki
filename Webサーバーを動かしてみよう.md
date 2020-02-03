@@ -39,9 +39,7 @@ Webページのデータをサービスする役割を持つコンピュータ�
 
 そのため、どんなメーカーのスマートフォンでも同じようにWebページを閲覧することができるのです。
 
-<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_server_arch.png">
-Webサーバーのイメージ図
-</a>
+![Webサーバーのイメージ図](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_server_arch.png)
 
 ## Webアプリケーションって何？
 
