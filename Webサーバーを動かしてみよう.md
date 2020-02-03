@@ -59,9 +59,8 @@ Webサーバーとは、”Webブラウザから要求されたデータを探�
 これら21世紀の素敵なインターネットは、（例によって大雑把な説明ですが）下図のようなアーキテクチャで実装された
 Webアプリケーションによって実現しています。
 
-<a href="https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_app_server_arch.png">
-Webアプリケーションのイメージ図
-</a>
+
+![Webアプリケーションのイメージ図](https://raw.githubusercontent.com/towninc/server-walkthrough/master/images/web_app_server_arch.png)
 
 前項のWebサーバーに加えて、下記の要素が増えました。
 
