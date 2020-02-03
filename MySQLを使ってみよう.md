@@ -131,24 +131,44 @@ MySQLに対して命令(あのデータ検索しろ、このデータを追加�
 * `mysql-server`: MySQLサーバー本体
 * `mysql`: MySQLサーバーに接続して作業するためのクライアント
 
+入れる前に、レポジトリを追加しましょう。
+
 ```
-yum install mysql mysql-server
+yum -y -d 1 install http://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm
+```
+
+違うバージョンが入らないよう、mysql5.7だけ有効にします。
+
+```
+yum-config-manager --disable mysql55-community >/dev/null
+yum-config-manager --disable mysql56-community >/dev/null
+yum-config-manager --enable mysql57-community >/dev/null
+```
+
+```
+yum install mysql-community-devel mysql-community-server
 ```
 
 例によって、自動起動の設定と`mysql-server`の起動を行います。
 `mysql-server`は、サーバー上では`mysqld`と表記されている場合が多いです。
 
 ```
-chkconfig mysqld on
-service mysqld start
+systemctl enable mysqld
+systemctl start mysqld
 ```
 
 ## MySQLにログインしてみよう
 
+インストール時に自動的にパスワードが設定されますので、ログからパスワードを確認します。
+
+```
+cat /var/log/mysqld.log | grep root
+```
+
 ターミナルで下記のコマンドを入力して、MySQLにログインします。
 
 ```
-mysql
+mysql -u root -p
 ```
 
 なにやらずらずら表示されますが、`mysql>`のような表示(mysqlのプロンプト)がでていたらログイン成功です。
@@ -167,6 +187,12 @@ owners.
 Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
 
 mysql>
+```
+
+初期のパスワードを変更しないと操作が制限されるため、パスワードを変更します。
+
+```
+mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'Intern@1234';
 ```
 
 これ以降のコマンドは、mysqlのプロンプトに対して実行します。
